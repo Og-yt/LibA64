@@ -12,6 +12,7 @@ double arm64asm_sub_f64(double lhs, double rhs);
 double arm64asm_mul_f64(double lhs, double rhs);
 double arm64asm_div_f64(double lhs, double rhs);
 uint64_t arm64asm_power_u64(uint64_t lhs, uint64_t rhs);
+uint64_t arm64asm_sqrn_u64(uint64_t lhs, uint64_t rhs);
 
 #ifdef __cplusplus
 }
