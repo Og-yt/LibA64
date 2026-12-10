@@ -16,6 +16,7 @@ uint64_t arm64asm_sqrn_u64(uint64_t lhs, uint64_t rhs);
 
 double arm64asm_sin_f64(double x);
 double arm64asm_cos_f64(double x);
+double arm64asm_tan_f64(double x);
 
 #ifdef __cplusplus
 }
