@@ -28,6 +28,7 @@ void arm64asm_bubbleSort(int *a, int b);
 void arm64asm_insertionSort(int *a, int b);
 int arm64asm_binarySearch(const int *a, int n, int key);
 void arm64asm_heapSort(int *a, int n);
+void arm64asm_mergeSort(int *a, int n, int *temp);
 
 #ifdef __cplusplus
 }
