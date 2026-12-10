@@ -7,6 +7,7 @@ extern "C" {
 
 double arm64asm_add_f64(double lhs, double rhs);
 double arm64asm_sub_f64(double lhs, double rhs);
+double arm64asm_mul_f64(double lhs, double rhs);
 
 #ifdef __cplusplus
 }
