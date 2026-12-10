@@ -21,6 +21,9 @@ double arm64asm_asin_f64(double x);
 double arm64asm_acos_f64(double x);
 double arm64asm_atan_f64(double x);
 
+// algorithm
+void arm64asm_quickSort(int arr[], int low, int high);
+
 #ifdef __cplusplus
 }
 #endif
