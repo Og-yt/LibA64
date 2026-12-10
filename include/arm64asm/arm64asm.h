@@ -1,7 +1,7 @@
 #ifndef ARM64ASM_ARM64ASM_H
 #define ARM64ASM_ARM64ASM_H
 
-#include <cstdint>
+#include <stdint.h>
 
 #ifdef __cplusplus
 extern "C" {
@@ -13,6 +13,8 @@ double arm64asm_mul_f64(double lhs, double rhs);
 double arm64asm_div_f64(double lhs, double rhs);
 uint64_t arm64asm_power_u64(uint64_t lhs, uint64_t rhs);
 uint64_t arm64asm_sqrn_u64(uint64_t lhs, uint64_t rhs);
+
+double arm64asm_sin_f64(double x);
 
 #ifdef __cplusplus
 }
