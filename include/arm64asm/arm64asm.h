@@ -7,6 +7,7 @@
 extern "C" {
 #endif
 
+// math
 double arm64asm_add_f64(double lhs, double rhs);
 double arm64asm_sub_f64(double lhs, double rhs);
 double arm64asm_mul_f64(double lhs, double rhs);
@@ -23,6 +24,7 @@ double arm64asm_atan_f64(double x);
 
 // algorithm
 void arm64asm_quickSort(int arr[], int low, int high);
+void arm64asm_bubbleSort(int *a, int b);
 
 #ifdef __cplusplus
 }
