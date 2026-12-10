@@ -18,6 +18,8 @@ double arm64asm_sin_f64(double x);
 double arm64asm_cos_f64(double x);
 double arm64asm_tan_f64(double x);
 double arm64asm_asin_f64(double x);
+double arm64asm_acos_f64(double x);
+double arm64asm_atan_f64(double x);
 
 #ifdef __cplusplus
 }
