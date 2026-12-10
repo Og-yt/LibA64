@@ -1,6 +1,6 @@
-# ARM64ASM
+# LibA64
 
-ARM64ASM is a C and C++ library containing Windows ARM64 assembly routines.
+LibA64 is a C and C++ library containing Windows ARM64 assembly routines.
 The initial release provides double-precision addition and subtraction and
 targets the Windows ARM64 GNU ABI with Clang/LLVM.
 
