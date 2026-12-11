@@ -49,6 +49,7 @@ void arm64asm_shellSort(int arr[], int size);
 
 // string
 size_t arm64asm_strlen(const char* str);
+int arm64asm_strcmp(const char* a, const char* b);
 
 #ifdef __cplusplus
 }
