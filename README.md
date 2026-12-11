@@ -26,6 +26,10 @@ cmake --preset windows-arm64-shared
 cmake --build --preset windows-arm64-shared
 ```
 
+The build also creates `arm64asm_example.exe` from `main.c`, linked to the
+library. Run the example from the selected build directory on Windows ARM64;
+building `main.c` alone does not link the library.
+
 Create a distributable ZIP for the selected build:
 
 ```powershell

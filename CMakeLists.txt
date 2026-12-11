@@ -49,7 +49,15 @@ target_include_directories(arm64asm
         $<INSTALL_INTERFACE:${CMAKE_INSTALL_INCLUDEDIR}>
 )
 
+add_executable(arm64asm_example main.c)
+target_link_libraries(arm64asm_example PRIVATE Arm64ASM::arm64asm)
+
 if(BUILD_TESTING)
+    add_test(NAME arm64asm.example COMMAND arm64asm_example)
+    set_tests_properties(arm64asm.example PROPERTIES
+        PASS_REGULAR_EXPRESSION "^5\\.000000"
+    )
+
     add_executable(arm64asm_test_c tests/test_c.c)
     target_link_libraries(arm64asm_test_c PRIVATE Arm64ASM::arm64asm)
     add_test(NAME arm64asm.c-api COMMAND arm64asm_test_c)

@@ -3,5 +3,5 @@
 
 int main()
 {
-    printf("%d", arm64asm_add_f64(1, 4));
+    printf("%f", arm64asm_add_f64(1, 4));
 }
