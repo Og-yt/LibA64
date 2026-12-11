@@ -42,6 +42,7 @@ int arm64asm_binarySearch(const int *a, int n, int key);
 void arm64asm_heapSort(int *a, int n);
 void arm64asm_mergeSort(int *a, int n, int *temp);
 __BST *arm64asm_BSTInsert(__BST *root, __BST *node);
+__AVL *arm64asm_AVLInsert(__AVL *root, __AVL *node);
 
 #ifdef __cplusplus
 }
