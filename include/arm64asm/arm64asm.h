@@ -44,6 +44,7 @@ void arm64asm_mergeSort(int *a, int n, int *temp);
 __BST *arm64asm_BSTInsert(__BST *root, __BST *node);
 __AVL *arm64asm_AVLInsert(__AVL *root, __AVL *node);
 void arm64asm_selectionSort(int arr[], int size);
+void arm64asm_shellSort(int arr[], int size);
 
 #ifdef __cplusplus
 }
