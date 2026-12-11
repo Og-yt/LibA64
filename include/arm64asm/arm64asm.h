@@ -1,11 +1,23 @@
 #ifndef ARM64ASM_ARM64ASM_H
 #define ARM64ASM_ARM64ASM_H
 
+#pragma once
+
 #include <stdint.h>
 
 #ifdef __cplusplus
 extern "C" {
 #endif
+
+typedef struct __ARM64ASM_NODE
+{
+    int key;
+    int height;
+
+    struct __ARM64ASM_NODE *left, *right;
+} __ARM64ASM_NODE;
+
+typedef __ARM64ASM_NODE __BST, __AVL;
 
 // math
 double arm64asm_add_f64(double lhs, double rhs);
@@ -29,6 +41,7 @@ void arm64asm_insertionSort(int *a, int b);
 int arm64asm_binarySearch(const int *a, int n, int key);
 void arm64asm_heapSort(int *a, int n);
 void arm64asm_mergeSort(int *a, int n, int *temp);
+__BST *arm64asm_BSTInsert(__BST *root, __BST *node);
 
 #ifdef __cplusplus
 }
