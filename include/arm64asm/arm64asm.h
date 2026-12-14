@@ -53,6 +53,7 @@ int arm64asm_strcmp(const char* a, const char* b);
 char *arm64asm_strcpy(char *dest, const char* src);
 void *arm64asm_memcpy(void *dest, const void *src, size_t n);
 void *arm64asm_memset(void *dest, int src, size_t n);
+void *arm64asm_memset128(void *dest, int src, size_t n);
 
 #ifdef __cplusplus
 }
